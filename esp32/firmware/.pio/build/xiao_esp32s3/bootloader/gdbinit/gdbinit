@@ -1,0 +1,2 @@
+source /Users/senyo/Desktop/WORLDFORMER/esp32/firmware/.pio/build/xiao_esp32s3/bootloader/gdbinit/symbols
+source /Users/senyo/Desktop/WORLDFORMER/esp32/firmware/.pio/build/xiao_esp32s3/bootloader/gdbinit/connect

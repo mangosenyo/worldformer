@@ -1,0 +1,7 @@
+name: worldformer
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+# prefix: /Users/username/anaconda3/envs/env-name
